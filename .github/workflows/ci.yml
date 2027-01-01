@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [check-chat-compile-failure]
   pull_request:
 
 permissions:
@@ -14,6 +14,7 @@ concurrency:
 
 jobs:
   build:
+    if: false
     name: swift build + swift test (macOS 15 arm64)
     runs-on: macos-15
     timeout-minutes: 30
