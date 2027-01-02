@@ -80,5 +80,3 @@ enum ServiceIcon {
         type == "swiftlet" ? "cpu" : "server.rack"
     }
 }
-
-#error("Intentional Chat CI failure for issue 148")
